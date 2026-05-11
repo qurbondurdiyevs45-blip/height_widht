@@ -1,0 +1,42 @@
+body {
+    background-color: #1e1e1e;
+    color: white;
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+.p_bir {
+    background-color: #8e44ad;
+    border: 2px solid #a29bfe;
+    padding: 10px;
+		overflow: scroll;
+    max-height: 150px;
+}
+
+.p_ikki {
+    background-color: #27ae60;
+    border: 2px solid #2ecc71;
+    padding: 10px;
+}
+
+.sarlavha {
+    background-color: #2980b9;
+    border: 2px solid #adca2d;
+    padding: 10px;
+
+    max-width: 600px;
+}
+.height {
+    background-color: #29b93a;
+    border: 2px solid #db8a34;
+    padding: 10px;
+    
+    max-width: 600px;
+}
+.lorem {
+	 background-color: #ae3d27;
+    border: 2px solid #cc2eb2;
+    padding: 10px;
+}
+
+
